@@ -99,7 +99,9 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Jan 10 - [2025年度总结——一直在路上](https://blog.csdn.net/weixin_63866037/article/details/157394697?spm=1001.2014.3001.5501)
 - Jan 26 - [2024年度总结——理想的风，吹进现实](https://lizhiyang.blog.csdn.net/article/details/145319862)
 - Jan 28 - [2023年度总结——忙忙碌碌，终有归章](https://lizhiyang.blog.csdn.net/article/details/135893193)
 - Jan 10 - [2022年度总结——一切都在慢慢变好](https://lizhiyang.blog.csdn.net/article/details/128625661)
+
 <!-- feed end -->
